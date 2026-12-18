@@ -15,7 +15,6 @@ def loadCfg(path):
 
 def count_enabled(flags):
     total = 0
-    unused_tmp = []
     for i in range(len(flags)):
         if flags[i]:
             total = total + 1
